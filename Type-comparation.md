@@ -1,19 +1,19 @@
-# Type comparation
+# . Type comparation
 
 Operators:
-- [typeof](#typeof)
-- [typesof]()
-- [baseof]()
-- [originof]()
-- [kindof]()
+- [typeof](#11-typeof)
+- [typesof](#12-typesof)
+- [baseof](#13-baseof)
+- [originof](#14-originof)
+- [kindof](#15-kindof)
 
 Methods:
-- [Extends]()
-- [Implements]()
+- [Extends](#21-extends)
+- [Implements](#22-implements)
 
-## Operators
+## 1. Operators
 
-### typeof {#typeof}
+### 1.1 typeof
 ```ts
 function typeof (x: any): Luva.Type|string {}
 ```
@@ -35,16 +35,16 @@ typeof (y) -- Luva.Number
 typeof (z) -- Human
 ```
 
-### typesof {#typesof}
+### 1.2. typesof
 
-### baseof {#baseof}
+### 1.3. baseof
 
-### originof {#originof}
+### 1.4. originof
 
-### kindof {#kindof}
+### 1.5. kindof
 
-## Methods
+## 2. Methods
 
-### Extends
+### 2.1. Extends
 
-### Implements
+### 2.2 Implements
