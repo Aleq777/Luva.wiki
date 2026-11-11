@@ -1,19 +1,19 @@
 # . Type comparation
 
 Operators:
-- [typeof](#11-typeof)
-- [typesof](#12-typesof)
-- [baseof](#13-baseof)
-- [originof](#14-originof)
-- [kindof](#15-kindof)
+- [typeof](#typeof)
+- [typesof](#typesof)
+- [baseof](#baseof)
+- [originof](#originof)
+- [kindof](#kindof)
 
 Methods:
-- [Extends](#21-extends)
-- [Implements](#22-implements)
+- [Extends](#extends)
+- [Implements](#implements)
 
 ## 1. Operators
 
-### 1.1 typeof
+### <h3 id="typeof">1.1. typeof</h3>
 ```ts
 function typeof (x: any): Luva.Type|string {}
 ```
@@ -35,16 +35,33 @@ typeof (y) -- Luva.Number
 typeof (z) -- Human
 ```
 
-### 1.2. typesof
+### <h3 id="typesof">1.2. typesof</h3>
+```ts
+function typesof (x: any): (Luva.Type|string)[] {}
+```
+Returns all types (inherited etc) as an array.
+It may be not the fastest way, as it generates
+that list by checking each reference to a type.
 
-### 1.3. baseof
+If you are looking for a way to check, if a
+variable extends some type or implements interface,
+use [Extends](#extends) or [Implements](#implements).
 
-### 1.4. originof
+```lua
+-- we have following hierarchy:
+-- Human : Animal : Living : Object
+local x = Human("John")
+local types = typesof (x) -- Human, Animal, Living, Object, "table"
+```
 
-### 1.5. kindof
+### <h3 id="baseof">1.3. baseof</h3>
+
+### <h3 id="originof">1.4. originof</h3>
+
+### <h3 id="kindof">1.5. kindof</h3>
 
 ## 2. Methods
 
-### 2.1. Extends
+### <h3 id="extends">2.1. Extends</h3>
 
-### 2.2 Implements
+### <h3 id="implements">2.2. Implements</h3>
