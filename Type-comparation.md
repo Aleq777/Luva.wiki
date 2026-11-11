@@ -34,7 +34,13 @@ typeof (x) -- "number"
 typeof (y) -- Luva.Number
 typeof (z) -- Human
 ```
-
+**Warning!**\
+If you check some type, it will always
+return [Luva.Type]() or self.
+```lua
+typeof (Human) -- Luva.Type
+typeof ("number") -- "number"
+```
 ### <h3 id="typesof">1.2. typesof</h3>
 ```ts
 function typesof (x: any): (Luva.Type|string)[] {}
@@ -54,8 +60,14 @@ local x = Human("John")
 local types = typesof (x) -- Human, Animal, Living, Object, "table"
 ```
 
+**Warning!**\
+`typesof`, just like [typeof](#typeof), will return
+`{ Luva.Type }` or self (in an array).
 ### <h3 id="baseof">1.3. baseof</h3>
-
+```ts
+function baseof (x: any): Luva.Type {}
+```
+Returns a reference to the inherited type.
 ### <h3 id="originof">1.4. originof</h3>
 
 ### <h3 id="kindof">1.5. kindof</h3>
