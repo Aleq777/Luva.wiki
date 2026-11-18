@@ -1,19 +1,19 @@
 # . Type comparation
 
 Operators:
-- [typeof](#typeof)
-- [typesof](#typesof)
-- [baseof](#baseof)
-- [originof](#originof)
+<!-- - [typeof](#typeof) -->
+<!-- - [typesof](#typesof) -->
+<!-- - [baseof](#baseof) -->
+<!-- - [originof](#originof) -->
 - [kindof](#kindof)
 
 Methods:
 - [Extends](#extends)
-- [Implements](#implements)
+<!-- - [Implements](#implements) -->
 
 ## 1. Operators
 
-### <h3 id="typeof">1.1. typeof</h3>
+<!-- ### <h3 id="typeof">1.1. typeof</h3>
 ```ts
 function typeof (x: any): Luva.Type|string {}
 ```
@@ -68,12 +68,62 @@ local types = typesof (x) -- Human, Animal, Living, Object, "table"
 function baseof (x: any): Luva.Type {}
 ```
 Returns a reference to the inherited type.
-### <h3 id="originof">1.4. originof</h3>
+### <h3 id="originof">1.4. originof</h3> -->
 
 ### <h3 id="kindof">1.5. kindof</h3>
+```lua
+---@param x any
+---@return string kind
+---@nodiscard
+function kindof (x) end
+```
+
+Returns the [kind]() of something.\
+Examples:
+```lua
+Human = class {}
+local mooseMan = Human()
+local x = 10
+
+kindof (Human) -- class
+kindof (mooseMan) -- instance
+kindof (x) -- Lua
+```
+
+> [!NOTE]
+> `kindof` is used mainly by the Luva engine. Most times, you should use `typeof` and other operators.
+
 
 ## 2. Methods
 
 ### <h3 id="extends">2.1. Extends</h3>
+```lua
+---@cast instance Luva.Object
+---@param self Luva.Object
+---@param typeT Luva.Type
+---@return boolean
+---@nodiscard
+function instance.Extends(self, typeT) end
+```
+If the `instance` of some type extends `typeT`, returns `true`, otherwise `false`.
 
-### <h3 id="implements">2.2. Implements</h3>
+> [!NOTE]
+> `Extends` will search through the whole inheritance tree (excluding Object unless it inherits it directly), so `Car : Vehicle : Thing : Object`, `Car():Extends(Thing)` will return true.
+
+> [!CAUTION]
+> All Luva objects extend [Luva.Object](). Using `x:Extends(Object)` will return `true` ONLY when it directly inherits it. Any higher type will return `false`.\
+> Considering `Human : Animal : Object`, `Animal():Extends(Object)` is true, `Human():Extends(Object)` is false.
+
+Examples:
+```lua
+Animal = class { extends = Object } -- even without explicit inheritance it will inherit Object
+local moose = Animal()
+moose:Extends(Object) -- true
+
+Human = class { extends = Animal } -- yes, humans are animals by biology definition
+local mooseMan = Human()
+mooseMan:Extends(Animal) -- true
+mooseMan:Extends(Object) -- false, because it isn't direct for Object case
+```
+
+<!-- ### <h3 id="implements">2.2. Implements</h3> -->
