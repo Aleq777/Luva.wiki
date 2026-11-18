@@ -14,6 +14,7 @@ Here, you will find EVERYTHING. From documentation (mostly documentation), throu
 - Creating project
 - Your first Luva project
 - Enhanced scalar types
+- [Type comparation](./Type-comparation)
 - New exception handling
 - Creating custom types
 - 
