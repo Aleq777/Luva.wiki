@@ -7,7 +7,7 @@
 - [destructor]()
 - [empty]()
 - [field]()
-- [kindof]()
+- [kindof](https://github.com/Aleq777/Luva/wiki/Type-comparation#kindof)
 - [import]()
 - [match]()
 - [prototype]()
