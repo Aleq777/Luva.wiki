@@ -6,7 +6,7 @@ Welcome to the Luva wiki!
 
 Here, you will find EVERYTHING. From documentation (mostly documentation), through examples to fun facts and useless info.
 
-# Table of contents
+<h1 label="toc">Table of contents</h1>
 
 - [Introduction](./Introduction)
 - [Luva principles](./Luva-principles)
