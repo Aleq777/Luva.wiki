@@ -9,7 +9,7 @@ Here, you will find EVERYTHING. From documentation (mostly documentation), throu
 # Table of contents
 
 - [Introduction](./Introduction)
-- Luva principles
+- [Luva principles](./Luva-principles)
 - Naming suggestions
 - Creating project
 - Your first Luva project
