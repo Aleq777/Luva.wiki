@@ -10,11 +10,9 @@ Here, you will find EVERYTHING. From documentation (mostly documentation), throu
 
 - [Introduction](./Introduction)
 - [Luva principles](./Luva-principles)
-- Naming suggestions
-- Creating project
-- Your first Luva project
-- Enhanced scalar types
+- [Naming suggestions](./Naming-suggestions)
+- [Creating project](./Creating-project)
+- [Enhanced scalar types](./Enhanced-scalar-types)
 - [Type comparation](./Type-comparation)
-- New exception handling
-- Creating custom types
-- 
+- [New exception handling](./New-exception-handling)
+- [Creating custom types](./Creating-custom-types)
