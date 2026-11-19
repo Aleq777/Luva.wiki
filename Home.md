@@ -8,7 +8,7 @@ Here, you will find EVERYTHING. From documentation (mostly documentation), throu
 
 # Table of contents
 
-- Introduction
+- [Introduction](./Introduction)
 - Luva principles
 - Naming suggestions
 - Creating project
