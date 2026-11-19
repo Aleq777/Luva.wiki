@@ -3,7 +3,7 @@ Luva provides restrictive type checking with inheritance.
 With help of intelisense and [LuaLS](), the programmer should always know
 what type is the variable.
 
-> [!WARN]
+> [!WARNING]
 > Type checking has a significant impact on code performance.
 > If you want your code to be as fast as possible, then:
 > 1. Use [pseudo-async]()
