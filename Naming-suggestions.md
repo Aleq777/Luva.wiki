@@ -21,7 +21,7 @@ This is my notation used for Luva:
 
 > [!TIP]
 > You don't have to write code like this,
-> sticking to a single style will improve readability
+> but sticking to a single style will improve readability
 > between projects.
 
 # Names meaning
