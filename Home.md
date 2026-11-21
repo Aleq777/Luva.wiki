@@ -1,6 +1,8 @@
 [![Static badge](https://img.shields.io/badge/language-English-blue)](https://github.com/Aleq777/Luva/wiki)
-[![Static badge](https://img.shields.io/badge/language-Polski-red)](https://github.com/Aleq777/Luva/wiki/pl-PL)\
+<!--[![Static badge](https://img.shields.io/badge/language-Polski-red)](https://github.com/Aleq777/Luva/wiki/pl-PL)\-->
 :uk:/:us: English
+
+<h6>For version: 0.0-beta-1.3.0</h6>
 
 Welcome to the Luva wiki!
 
