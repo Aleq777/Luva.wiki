@@ -73,7 +73,7 @@ Returns a reference to the inherited type.
 ### <h3 id="kindof">1.5. kindof</h3>
 ```lua
 ---@param x any
----@return string kind
+---@return Luva.KindsEnum kind
 ---@nodiscard
 function kindof (x) end
 ```
