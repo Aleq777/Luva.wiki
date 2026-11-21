@@ -87,7 +87,7 @@ local x = 10
 
 kindof (Human) -- class
 kindof (mooseMan) -- instance
-kindof (x) -- Lua
+kindof (x) -- scalar_lua
 ```
 
 > [!NOTE]
