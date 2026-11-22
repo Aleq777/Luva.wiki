@@ -15,6 +15,7 @@ Here, you will find EVERYTHING. From documentation (mostly documentation), throu
 - [Naming suggestions](./Naming-suggestions)
 - Important definitions
 - Luva and _LUVA
+- Objects (multi-setter, get-set etc)
 - [Creating project](./Creating-project)
 - Enhanced scalar types
 - [Type comparation](./Type-comparation)
@@ -22,3 +23,4 @@ Here, you will find EVERYTHING. From documentation (mostly documentation), throu
 - New special operators and keywords
 - Pseudo async
 - [Creating custom types](./Creating-custom-types)
+- LuaLS (+enum)
