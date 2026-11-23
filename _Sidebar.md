@@ -14,6 +14,7 @@
 - [prototype](./Creating-custom-type#prototype)
 - [readonly](./Creating-custom-type#readonly)
 - [static](./Creating-custom-type#static)
+- subkindof
 - [switch]()
 <!-- - [alias]() -->
 <!-- - [delete]() -->
