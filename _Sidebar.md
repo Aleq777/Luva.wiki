@@ -1,21 +1,21 @@
 
 # Keywords
+- accessor
 - [class](./Creating-custom-types#class)
-- [const](./Creating-custom-type#const)
-- [constructor](./Creating-custom-type#constructor)
-- [default (constructor)](./Creating-custom-type#default)
-- [default (switch/match)]()
-- [destructor](./Creating-custom-type#destructor)
-- [empty]()
-- [field](./Creating-custom-type#field)
+- const
+- constructor
+- default (constructor)
+- default (switch/match)
+- destructor
 - [kindof](./Type-comparation#kindof)
-- [import]()
-- [match]()
-- [prototype](./Creating-custom-type#prototype)
-- [readonly](./Creating-custom-type#readonly)
-- [static](./Creating-custom-type#static)
+- import
+- match
+- prototype
+- readonly
+- static
 - subkindof
-- [switch]()
+- switch
+- typeof
 <!-- - [alias]() -->
 <!-- - [delete]() -->
 <!-- - [using]() -->
