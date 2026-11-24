@@ -1,6 +1,7 @@
 # . Type comparation
 
 Operators:
+
 - [typeof](#typeof)
 <!-- - [typesof](#typesof) -->
 <!-- - [baseof](#baseof) -->
@@ -8,12 +9,14 @@ Operators:
 - [kindof](#kindof)
 
 Methods:
+
 - [Extends](#extends)
 <!-- - [Implements](#implements) -->
 
 ## 1. Operators
 
-### <h3 id="typeof">1.1. typeof</h3>
+<h3 id="typeof">1.1. typeof</h3>
+
 ```lua
 ---@param x any
 ---@return Luva.Type|type
@@ -27,6 +30,7 @@ a string (just like [type](https://www.lua.org/manual/5.1/manual.html#pdf-type))
 it returns a reference to the type.
 
 Example:
+
 ```lua
 Human = class { }
 
@@ -38,9 +42,11 @@ typeof (x) -- "number"
 typeof (y) -- Luva.Number
 typeof (z) -- Human
 ```
+
 **Warning!**\
 If you check some type, it will always
 return `"table"` or `"string"`
+
 ```lua
 typeof (Human) -- "table"
 typeof ("number") -- "string"
@@ -76,7 +82,8 @@ function baseof (x: any): Luva.Type {}
 Returns a reference to the inherited type.
 ### <h3 id="originof">1.4. originof</h3> -->
 
-### <h3 id="kindof">1.5. kindof</h3>
+<h3 id="kindof">1.5. kindof</h3>
+
 ```lua
 ---@param x any
 ---@return Luva.KindsEnum kind
@@ -99,6 +106,31 @@ kindof (x) -- scalar_lua
 > [!NOTE]
 > `kindof` is used mainly by the Luva engine. Most times, you should use `typeof` and other operators.
 
+<h3 id="param">1.6 param</h3>
+
+```lua
+---@param var any
+---@param requiredType Luva.Type|type
+---@param acceptNil boolean?
+function param (var, requiredType, acceptNil) end
+```
+
+Asserts that the type of `var` is `requiredType`, else it will throw error.
+By default, it prohibits `nil` values, but setting `acceptNil` to `true` will
+let you do that.
+
+Examples:
+```lua
+function Sum(a, b)
+    param (a, "number")
+    param (b, "number")
+    return a + b
+end
+```
+
+> [!WARNING]
+> `param` works only when `Config.FullTypeChecking` is `true`.
+> If it's disabled, Luva will simply ignore that.
 
 ## 2. Methods
 
