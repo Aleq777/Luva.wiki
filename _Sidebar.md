@@ -5,6 +5,7 @@
 - const
 - constructor
 - default (constructor)
+- default (operator)
 - default (switch/match)
 - destructor
 - [kindof](./Type-comparation#kindof)
