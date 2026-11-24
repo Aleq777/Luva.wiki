@@ -10,6 +10,7 @@
 - [kindof](./Type-comparation#kindof)
 - import
 - match
+- [param](./Type-comparation#param)
 - prototype
 - readonly
 - static
