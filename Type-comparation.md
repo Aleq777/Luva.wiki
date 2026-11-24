@@ -1,7 +1,7 @@
 # . Type comparation
 
 Operators:
-<!-- - [typeof](#typeof) -->
+- [typeof](#typeof)
 <!-- - [typesof](#typesof) -->
 <!-- - [baseof](#baseof) -->
 <!-- - [originof](#originof) -->
@@ -13,13 +13,17 @@ Methods:
 
 ## 1. Operators
 
-<!-- ### <h3 id="typeof">1.1. typeof</h3>
-```ts
-function typeof (x: any): Luva.Type|string {}
+### <h3 id="typeof">1.1. typeof</h3>
+```lua
+---@param x any
+---@return Luva.Type|type
+---@nodiscard
+function typeof (x) end
 ```
+
 Returns the type of variable/value.
 If it's scalar (Lua), it will return
-a string (just like [type]()). Otherwise
+a string (just like [type](https://www.lua.org/manual/5.1/manual.html#pdf-type)). Otherwise
 it returns a reference to the type.
 
 Example:
@@ -36,11 +40,13 @@ typeof (z) -- Human
 ```
 **Warning!**\
 If you check some type, it will always
-return [Luva.Type]() or self.
+return `"table"` or `"string"`
 ```lua
-typeof (Human) -- Luva.Type
-typeof ("number") -- "number"
+typeof (Human) -- "table"
+typeof ("number") -- "string"
 ```
+
+<!--
 ### <h3 id="typesof">1.2. typesof</h3>
 ```ts
 function typesof (x: any): (Luva.Type|string)[] {}
