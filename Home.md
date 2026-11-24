@@ -20,7 +20,7 @@ Here, you will find EVERYTHING. From documentation (mostly documentation), throu
 - Enhanced scalar types
 - [Type comparation](./Type-comparation)
 - New exception handling
-- New special operators and keywords
+- [New special operators and keywords](./New-special-operators-and-keywords)
 - Pseudo async
 - [Creating custom types](./Creating-custom-types)
 - LuaLS (+enum)
