@@ -15,7 +15,7 @@
 - static
 - subkindof
 - switch
-- typeof
+- [typeof](./Type-comparation#typeof)
 <!-- - [alias]() -->
 <!-- - [delete]() -->
 <!-- - [using]() -->
