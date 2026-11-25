@@ -9,7 +9,7 @@
 - default (switch/match)
 - destructor
 - [kindof](./Type-comparation#kindof)
-- import
+- [import](./Module-package-importing#import)
 - match
 - maybe
 - [param](./Type-comparation#param)
