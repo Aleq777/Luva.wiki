@@ -15,6 +15,7 @@ Here, you will find EVERYTHING. From documentation (mostly documentation), throu
 - [Naming suggestions](./Naming-suggestions)
 - Important definitions
 - Luva and _LUVA
+- [Modules/packages importing](./Modules-packages-importing)
 - Objects (multi-setter, get-set etc)
 - [Creating project](./Creating-project)
 - Enhanced scalar types
