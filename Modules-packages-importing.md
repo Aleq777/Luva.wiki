@@ -8,7 +8,7 @@ function import (path) end
 ```
 
 This function let's you import any file, module-saving included. The order of imports doesn't matter as long as it's on the top of the file. <br />
-This function uses `dofile`. If you want to change it - you need to change [`Program.lua`](../Program.lua) (entry file) and [`base.lua`](../Luva/base.lua) (`import` definition). <br />
+This function uses `dofile`. If you want to change it - you need to change [`Program.lua`](../blob/Official/Program.lua) (entry file) and [`base.lua`](../blobl/Official/Luva/base.lua) (`import` definition). <br />
 All required components for Luva are already imported (in `Program.lua` which imports `Main.lua`, so you don't have to do anything).
 
 Example:
