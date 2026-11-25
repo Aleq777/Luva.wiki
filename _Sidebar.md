@@ -5,8 +5,8 @@
 - const
 - constructor
 - default (constructor)
-- default (operator)
-- [default (switch/match)](./New-special-operators-and-keywords#default)
+- [default (operator)](./New-special-operators-and-keywords#default)
+- [default (switch/match)](./New-special-operators-and-keywords#default_case)
 - destructor
 - [kindof](./Type-comparation#kindof)
 - [import](./Modules-packages-importing#import)
