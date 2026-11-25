@@ -6,18 +6,18 @@
 - constructor
 - default (constructor)
 - default (operator)
-- default (switch/match)
+- [default (switch/match)](./New-special-operators-and-keywords#default)
 - destructor
 - [kindof](./Type-comparation#kindof)
 - [import](./Modules-packages-importing#import)
-- match
+- [match](./New-special-operators-and-keywords#match)
 - maybe
 - [param](./Type-comparation#param)
 - prototype
 - readonly
 - static
 - subkindof
-- switch
+- [switch](./New-special-operators-and-keywords#switch)
 - [typeof](./Type-comparation#typeof)
 <!-- - [alias]() -->
 <!-- - [delete]() -->
