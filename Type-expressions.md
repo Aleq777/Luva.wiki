@@ -7,7 +7,7 @@ Operators:
 <!-- - [baseof](#baseof) -->
 <!-- - [originof](#originof) -->
 - [kindof](#kindof)
-- as
+- [as](#as)
 
 Methods:
 
@@ -132,6 +132,40 @@ end
 > [!WARNING]
 > `param` works only when `Config.FullTypeChecking` is `true`.
 > If it's disabled, Luva will simply ignore that.
+
+<h3 id="as">1.7. as</h3>
+
+```lua
+---@param data any
+---@param newType type|Luva.Type
+---@return any newType
+---@nodiscard
+function as (data, newType) end
+```
+
+Converts `data` to a `newType` type. Scalar Lua types have predefined conversions between themselves (excluding `function`, `thread`, `userdata` and `nil`).
+
+> [!CAUTION]
+> You have 2 ways of creating a string conversion
+> - Conversion `["string"] = function (self)`
+> - `:ToString(self)` method override
+> 
+> Luva, Lua and metatables use __`ToString` method__. Use the string conversion (`as`) only as your own, additional conversion, and use `ToString` as main method. 
+
+Example:
+
+```lua
+Human = class {
+    ["number"] = function (self) return self.Age end,
+    [Animal] = function (self) return Animal.CreateFrom(self) end,
+}
+
+local aleq = Human()
+print( as(aleq, "number") ) -- prints the age
+```
+
+> [!TIP]
+> Backward conversions are implicitly defined. For `Human extends Animal`, cast `as(someHuman, Animal)` doesn't need a definition but you can override it to change it's behaviour.
 
 ## 2. Methods
 
