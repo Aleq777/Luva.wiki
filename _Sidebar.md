@@ -1,25 +1,25 @@
 
 # Keywords
 - accessor
-- as
-- [class](./Creating-custom-types#class)
+- [as](./Type-expressions#as)
+- class
 - const
 - constructor
 - default (constructor)
-- [default (operator)](./New-special-operators-and-keywords#default)
-- [default (switch/match)](./New-special-operators-and-keywords#default_case)
+- [default (operator)](./Special-keywords#default)
+- [default (switch/match)](./Special-operators#default_case)
 - destructor
-- [kindof](./Type-comparation#kindof)
-- [import](./Modules-packages-importing#import)
-- [match](./New-special-operators-and-keywords#match)
+- [kindof](./Type-expressions#kindof)
+- [import](./Modules-packages#import)
+- [match](./Special-keywords#match)
 - maybe
-- [param](./Type-comparation#param)
+- [param](./Type-expressions#param)
 - prototype
 - readonly
 - static
 - subkindof
-- [switch](./New-special-operators-and-keywords#switch)
-- [typeof](./Type-comparation#typeof)
+- [switch](./Special-keywords#switch)
+- [typeof](./Type-expressions#typeof)
 <!-- - [alias]() -->
 <!-- - [delete]() -->
 <!-- - [using]() -->
