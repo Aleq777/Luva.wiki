@@ -15,13 +15,13 @@ Here, you will find EVERYTHING. From documentation (mostly documentation), throu
 - [Naming suggestions](./Naming-suggestions)
 - Important definitions
 - Luva and _LUVA
-- [Modules/packages importing](./Modules-packages-importing)
-- Objects (multi-setter, get-set etc)
-- [Creating project](./Creating-project)
+- [Modules/packages](./Modules-packages)
+- Objects
+- [Type expressions](./Type-expressions)
 - Enhanced scalar types
-- [Type comparation](./Type-comparation)
-- New exception handling
-- [New special operators and keywords](./New-special-operators-and-keywords)
+- [Creating project](./Creating-project)
+- Creating custom type
+- Exception handling
+- [Special keywords](./Special-keywords)
 - Pseudo async
-- [Creating custom types](./Creating-custom-types)
 - LuaLS (+enum)
