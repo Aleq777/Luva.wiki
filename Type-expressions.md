@@ -7,6 +7,7 @@ Operators:
 <!-- - [baseof](#baseof) -->
 <!-- - [originof](#originof) -->
 - [kindof](#kindof)
+- [param](#param)
 - [as](#as)
 
 Methods:
