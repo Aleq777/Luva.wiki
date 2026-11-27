@@ -10,18 +10,18 @@ Here, you will find EVERYTHING. From documentation (mostly documentation), throu
 
 <h1 id="toc">Table of contents</h1>
 
-- [Introduction](./Introduction)
-- [Luva principles](./Luva-principles)
-- [Naming suggestions](./Naming-suggestions)
-- Important definitions
-- Luva and _LUVA
-- [Modules/packages](./Modules-packages)
-- Objects
-- [Type expressions](./Type-expressions)
-- Enhanced scalar types
-- [Creating project](./Creating-project)
-- Creating custom type
-- Exception handling
-- [Special keywords](./Special-keywords)
-- Pseudo async
-- LuaLS (+enum)
+1. [Introduction](./Introduction)
+1. [Luva principles](./Luva-principles)
+1. [Naming suggestions](./Naming-suggestions)
+1. Important definitions
+1. Luva and _LUVA
+1. [Modules/packages](./Modules-packages)
+1. Objects
+1. [Type expressions](./Type-expressions)
+1. Enhanced scalar types
+1. [Creating project](./Creating-project)
+1. Creating custom type
+1. Exception handling
+1. [Special keywords](./Special-keywords)
+1. Pseudo async
+1. LuaLS (+enum)
