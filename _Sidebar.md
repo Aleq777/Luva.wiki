@@ -1,6 +1,7 @@
 
 # Keywords
 - accessor
+- as
 - [class](./Creating-custom-types#class)
 - const
 - constructor
